@@ -9,7 +9,7 @@ pub fn solve(input: &str) {
     let rows = worksheet.len()-1;
     
     let mut ans_part1: u64 = 0;
-    let mut ans_part2: u64 = 0;
+    let ans_part2: u64 = 0;
     
     for i in 0..cols {
         let mut ans = 1u64;
