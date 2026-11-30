@@ -14,8 +14,8 @@ fn main() {
     aoc2025::day2::solve(&get_input(2025, 2));
     aoc2025::day3::solve(&get_input(2025, 3));
     aoc2025::day4::solve(&get_input(2025, 4));
-    aoc2025::day5::solve(&get_input(2025, 5)); 
-
+    aoc2025::day5::solve(&get_input(2025, 5));
+    aoc2025::day6::solve(&get_input(2025, 6)); 
     
     println!("\nRuntime : {:?}\n", start_time.elapsed());
 }
